@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.14.0 on darwin)" generated="2025-12-04T10:57:39.719887" rpa="false" schemaversion="5">
+<suite id="s1" name="PythonUIAutomation" source="/Users/dennisfernandez/Desktop/Simi Doc/Python Programs/PythonUIAutomation">
+<suite id="s1-s1" name="Tests" source="/Users/dennisfernandez/Desktop/Simi Doc/Python Programs/PythonUIAutomation/tests">
+<suite id="s1-s1-s1" name="Checkboxtest" source="/Users/dennisfernandez/Desktop/Simi Doc/Python Programs/PythonUIAutomation/tests/checkboxtest.robot">
+<test id="s1-s1-s1-t1" name="Check the Home CheckBox" line="14">
+<kw name="Open the browser demoqa url" owner="common" type="SETUP">
+<kw name="Create Webdriver" owner="SeleniumLibrary">
+<msg time="2025-12-04T10:57:39.801207" level="INFO">Creating an instance of the Chrome WebDriver.</msg>
+<arg>${browser}</arg>
+<doc>Creates an instance of Selenium WebDriver.</doc>
+<status status="PASS" start="2025-12-04T10:57:39.801127" elapsed="1.592939"/>
+</kw>
+<kw name="Go To" owner="SeleniumLibrary">
+<msg time="2025-12-04T10:57:41.398111" level="INFO">Opening url 'https://demoqa.com/text-box'</msg>
+<arg>${URL}</arg>
+<doc>Navigates the current browser window to the provided ``url``.</doc>
+<status status="PASS" start="2025-12-04T10:57:41.397701" elapsed="0.389573"/>
+</kw>
+<status status="PASS" start="2025-12-04T10:57:39.800865" elapsed="1.988669"/>
+</kw>
+<kw name="Click on CheckBox link in home page" owner="checkboxpage">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-12-04T10:57:41.792878" level="INFO">Clicking element '//*[@id="item-1"]/span'.</msg>
+<arg>${checkboxpagelink}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-12-04T10:57:41.792113" elapsed="2.430846"/>
+</kw>
+<status status="PASS" start="2025-12-04T10:57:41.791280" elapsed="2.431778"/>
+</kw>
+<kw name="Verify that checkbox page is displayed" owner="checkboxpage">
+<kw name="Verify that ${checkpagetitle} is displayed" owner="common" source_name="Verify that ${pagetitle} is displayed">
+<kw name="Element Should Be Visible" owner="SeleniumLibrary">
+<msg time="2025-12-04T10:57:44.239428" level="INFO">Element '//*[@id="app"]/div/div/div/div[2]/h1' is displayed.</msg>
+<arg>${pagetitle}</arg>
+<arg>${expPageTitle}</arg>
+<doc>Verifies that the element identified by ``locator`` is visible.</doc>
+<status status="PASS" start="2025-12-04T10:57:44.223584" elapsed="0.015930"/>
+</kw>
+<arg>checkbox</arg>
+<status status="PASS" start="2025-12-04T10:57:44.223450" elapsed="0.016127"/>
+</kw>
+<status status="PASS" start="2025-12-04T10:57:44.223229" elapsed="0.016379"/>
+</kw>
+<kw name="Wait until the checkbox title is displayed" owner="checkboxpage">
+<kw name="Wait until ${checkpagetitle} is displayed" owner="common" source_name="Wait until ${eleVal} is displayed">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${eleVal}</arg>
+<arg>timeout=10</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-12-04T10:57:44.240067" elapsed="0.006678"/>
+</kw>
+<status status="PASS" start="2025-12-04T10:57:44.239949" elapsed="0.006882"/>
+</kw>
+<status status="PASS" start="2025-12-04T10:57:44.239783" elapsed="0.007074"/>
+</kw>
+<kw name="Set focus on checkbox field" owner="checkboxpage">
+<kw name="Setting focus on an ${checkboxhome}" owner="common" source_name="Setting focus on an ${Elementtofocus}">
+<kw name="Set Focus To Element" owner="SeleniumLibrary">
+<arg>${Elementtofocus}</arg>
+<doc>Sets the focus to the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-12-04T10:57:44.247352" elapsed="0.008437"/>
+</kw>
+<status status="PASS" start="2025-12-04T10:57:44.247222" elapsed="0.008633"/>
+</kw>
+<status status="PASS" start="2025-12-04T10:57:44.247020" elapsed="0.008857"/>
+</kw>
+<kw name="Click on Home checkbox" owner="checkboxpage">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-12-04T10:57:44.256252" level="INFO">Clicking element '//*[@id="tree-node"]/ol/li/span/label/span[1]'.</msg>
+<arg>${checkboxhome}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-12-04T10:57:44.256147" elapsed="0.020610"/>
+</kw>
+<status status="PASS" start="2025-12-04T10:57:44.256011" elapsed="0.020811"/>
+</kw>
+<kw name="Verify the confirmation message is display" owner="checkboxpage">
+<kw name="Verify that ${selectedtext} is displayed" owner="common" source_name="Verify that ${pagetitle} is displayed">
+<kw name="Element Should Be Visible" owner="SeleniumLibrary">
+<msg time="2025-12-04T10:57:44.285285" level="INFO">Element '//*[@id="result"]/span[1]' is displayed.</msg>
+<arg>${pagetitle}</arg>
+<arg>${expPageTitle}</arg>
+<doc>Verifies that the element identified by ``locator`` is visible.</doc>
+<status status="PASS" start="2025-12-04T10:57:44.277228" elapsed="0.008111"/>
+</kw>
+<arg>You have selected :</arg>
+<status status="PASS" start="2025-12-04T10:57:44.277105" elapsed="0.008283"/>
+</kw>
+<status status="PASS" start="2025-12-04T10:57:44.276952" elapsed="0.008458"/>
+</kw>
+<kw name="Close Browser Session" owner="common" type="TEARDOWN">
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2025-12-04T10:57:44.285694" elapsed="0.083177"/>
+</kw>
+<status status="PASS" start="2025-12-04T10:57:44.285572" elapsed="0.083362"/>
+</kw>
+<tag>smoke</tag>
+<tag>ui</tag>
+<status status="PASS" start="2025-12-04T10:57:39.800552" elapsed="4.568432"/>
+</test>
+<doc>To validate the check Box</doc>
+<status status="PASS" start="2025-12-04T10:57:39.731824" elapsed="4.637479"/>
+</suite>
+<status status="PASS" start="2025-12-04T10:57:39.731490" elapsed="4.638074"/>
+</suite>
+<status status="PASS" start="2025-12-04T10:57:39.720508" elapsed="4.649198"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+<stat pass="1" fail="0" skip="0">smoke</stat>
+<stat pass="1" fail="0" skip="0">ui</stat>
+</tag>
+<suite>
+<stat name="PythonUIAutomation" id="s1" pass="1" fail="0" skip="0">PythonUIAutomation</stat>
+<stat name="Tests" id="s1-s1" pass="1" fail="0" skip="0">PythonUIAutomation.Tests</stat>
+<stat name="Checkboxtest" id="s1-s1-s1" pass="1" fail="0" skip="0">PythonUIAutomation.Tests.Checkboxtest</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
